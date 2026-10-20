@@ -48,6 +48,10 @@ No activity tracked
 
 ---
 
+![holy0unjinx Repo TCG](https://git-tcg.shxin.kr/api/badge/users/holy0unjinx.svg)
+
+---
+
 ### 📬 Contact
 
 - Mail: [holy_unjinx@naver.com](mailto:holy_unjinx@naver.com)
